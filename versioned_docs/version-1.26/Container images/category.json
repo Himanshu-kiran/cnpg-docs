@@ -1,0 +1,9 @@
+{
+    "label": "Container images",
+    "position": 3,
+    "link": {
+      "type": "generated-index",
+      "description": "Details about container images used in CloudNativePG."
+    }
+  }
+  
